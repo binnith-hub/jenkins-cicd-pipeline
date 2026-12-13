@@ -68,8 +68,6 @@ npm start
 
 ![Build 2 trigger](screenshots/03-build2-scm-trigger.png)
 
-**Job configuration**
-
 **Job configuration: trigger (Poll SCM every 2 minutes)**
 
 ![Job triggers](screenshots/04a-job-triggers.png)
