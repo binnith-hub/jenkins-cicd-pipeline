@@ -70,7 +70,13 @@ npm start
 
 **Job configuration**
 
-![Job configuration](screenshots/04-job-configuration.png)
+**Job configuration: trigger (Poll SCM every 2 minutes)**
+
+![Job triggers](screenshots/04a-job-triggers.png)
+
+**Job configuration: pipeline from Git (branch main, Jenkinsfile)**
+
+![Job pipeline](screenshots/04b-job-pipeline.png)
 
 **App running after deployment**
 
